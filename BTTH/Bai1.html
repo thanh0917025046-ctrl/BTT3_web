@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{background: #00c8ff;}
+        .container{
+            display: grid;
+            grid-template-areas: 
+                "header header"
+                "left right"
+                "footer footer";
+            grid-column: 1fr 1fr;
+            
+        }
+        .header{
+            display: flex;
+            justify-content: space-between;
+            grid-area: header;
+            background-color: aqua;
+            
+            
+        }
+        .left{
+            grid-area: left;
+            background-color: beige;
+            display: flex;
+            justify-content: be;
+        }
+        .right{
+            grid-area: right;
+            background-color: aquamarine;
+        }
+        .footer{
+            grid-area: footer;
+            background-color: blueviolet;
+            display: flex;
+            justify-content: center;
+        }
+        ul{
+            display: flex;
+            width: 50%;
+        }
+
+        .li_b{
+            list-style-type: "#";
+            margin: 10px;
+        }
+        img{
+            height: 45%;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="b"> 
+                <ul>
+                    <div class="li_b">
+                        <li>Home</li>
+                        <li>P</li>
+                        <li>s</li>
+                        <li>a</li>
+                        <li>c</li>
+                    </div>
+                </ul>
+
+            </div>
+           <li>jkhk</li>
+            </div>
+        <div class="left">
+            <div>
+                <h1>Registraction information</h1>
+                <div>
+                      <p>sart</p>
+
+                </div>
+                    <div>
+                        tht
+                    </div>
+            </div>
+            
+          
+            
+        </div>
+        <div class="right">
+            <img src="/minhchung/sky.png" alt="title">
+            <div>
+                stl
+            </div>
+                
+            </img>
+        </div>
+        <div class="footer">footer</div>
+        
+
+    </div>
+    
+</body>
+</html>
