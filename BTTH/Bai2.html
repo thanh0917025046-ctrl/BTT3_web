@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bai2</title>
+  <style>
+    body {
+      background: #00c8ff;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      display: grid;
+      grid-template-areas:
+        "header header"
+        "left right"
+        "footer footer";
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      padding: 10px;
+    }
+
+    .header {
+      grid-area: header;
+      background-color: aqua;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px;
+    }
+
+    .header ul {
+      display: flex;
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+      gap: 15px;
+    }
+
+    .header li {
+      cursor: pointer;
+    }
+
+    .left {
+      grid-area: left;
+      background-color: beige;
+      padding: 20px;
+    }
+
+    .right {
+      grid-area: right;
+      background-color: aquamarine;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .right img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .footer {
+      grid-area: footer;
+      background-color: blueviolet;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <ul>
+        <li>Home</li>
+        <li>Products</li>
+        <li>Services</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+      <div>Sky World</div>
+    </div>
+
+    <div class="left">
+      <h1>Registration Information</h1>
+      <p>Start your journey by filling out the form below.</p>
+      <p>More details coming soon...</p>
+    </div>
+
+    <div class="right">
+      <img src="/minhchung/sky.png" alt="Sky World">
+      <p>You've arrived. Journeys as great as the destinations.</p>
+    </div>
+
+    <div class="footer">
+      ©2006 Sky World Tours. All rights reserved. | Student Name | Student ID | Testing date: Sept 2006
+    </div>
+  </div>
+</body>
+</html>

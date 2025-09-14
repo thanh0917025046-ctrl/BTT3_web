@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-areas: 
+            "header header"
+            "left right"
+            "footer footer";
+            grid-template-columns: 1fr 1fr;
+
+        }
+        .header{
+            display: flex;
+           justify-content: space-between;
+            grid-area: header;
+
+            
+
+        }
+        .right{
+            grid-area: right;
+
+           
+        }
+        ul{
+            display: flex;
+            width: 50%;
+        }
+        li{
+            list-style-type: none;
+            width: 50%;
+        }
+
+       
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <ul>
+                <li>
+                heloo
+            </li>
+            <li>
+                helo
+            </li>
+
+            </ul>
+            
+
+        </div>
+        <div class="left">
+                1
+        </div>
+        <div class="right">
+            2
+        </div>
+        <div class="footer"> 
+            3
+        </div>
+        <div>
+</div>
+
+    </div>
+   
+    
+</body>
+</html>
