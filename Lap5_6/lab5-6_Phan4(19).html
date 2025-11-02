@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lịch sự kiện</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f4f6f9;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    .calendar {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr); /* 7 cột cho 7 ngày */
+      gap: 10px;
+    }
+
+    .day {
+      background: #fff;
+      border-radius: 8px;
+      padding: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      min-height: 120px;
+      transition: transform 0.2s;
+    }
+
+    .day:hover {
+      transform: scale(1.03);
+    }
+
+    .day h3 {
+      font-size: 16px;
+      color: #3498db;
+      margin: 0 0 8px;
+      text-align: center;
+    }
+
+    .event {
+      background: #eaf6ff;
+      border-left: 4px solid #3498db;
+      padding: 6px;
+      margin-bottom: 6px;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+
+    /* Responsive: khi màn hình nhỏ, chuyển sang ít cột */
+    @media (max-width: 900px) {
+      .calendar {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .calendar {
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1> Lịch sự kiện tuần này</h1>
+  <div class="calendar">
+    <div class="day">
+      <h3>Thứ 2</h3>
+      <div class="event">Họp nhóm dự án</div>
+      <div class="event">Thể dục buổi chiều</div>
+    </div>
+
+    <div class="day">
+      <h3>Thứ 3</h3>
+      <div class="event">Thuyết trình môn học</div>
+    </div>
+
+    <div class="day">
+      <h3>Thứ 4</h3>
+      <div class="event">Workshop AI</div>
+      <div class="event">Sinh nhật bạn </div>
+    </div>
+
+    <div class="day">
+      <h3>Thứ 5</h3>
+      <div class="event">Đi dã ngoại</div>
+    </div>
+
+    <div class="day">
+      <h3>Thứ 6</h3>
+      <div class="event">Xem phim cùng bạn</div>
+    </div>
+
+    <div class="day">
+      <h3>Thứ 7</h3>
+      <div class="event">Ăn tối với gia đình</div>
+    </div>
+
+    <div class="day">
+      <h3>Chủ nhật</h3>
+      <div class="event">Đi du lịch biển</div>
+    </div>
+  </div>
+</body>
+</html>

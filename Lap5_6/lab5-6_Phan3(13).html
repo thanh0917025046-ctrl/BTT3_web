@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form đặt bàn quán ăn</title>
+    <style>
+        .form h2{
+            color: #6495ed;
+            text-align: center;
+            padding: 10px;
+            margin: 50px;
+
+        }
+        .form{
+           
+            background:#cdd8ed ;
+            border-radius: 16px;
+            width: 500px;
+
+           
+        }
+        .box-eat-grid{
+            display:grid ;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            margin: 20px;
+
+        }
+        .formgroup {
+            display: flex;
+            flex-direction: column; /* label nằm trên input */
+        }
+        #request {
+            grid-column: span 2; /* textarea chiếm cả 2 cột */
+        }
+        
+        .form button {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 20px;
+            margin: 0 auto;            /* căn giữa nút */
+            padding: 10px 24px;
+            background: #6495ed;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            
+        }
+
+        .form button:hover {
+            background: #4169e1;
+        }
+
+        .form button:active {
+            transform: scale(0.97);
+        }
+    </style>
+</head>
+<body>
+    <form class="form">
+      <h2>Đặt bàn </h2>
+      <div class="box-eat-grid" aria-label="Đặt hàng">
+        <div class="formgroup">
+            <label for="Date">Ngày giờ:</label>
+            <input type="datetime-local" id="date" name="date">
+        </div>
+        <div class="formgroup">
+            <label for="request">Yêu cầu đặt biệt:</label>
+            <textarea name="request" id="request" rows="4" placeholder="Nhập yêu cầu:"></textarea>
+        </div>
+        <div class="formgroup">
+            <label for="people">Số người:</label>
+            <input type="number" id="people" name="people" min="1" placeholder="Nhập số người đến ăn:">
+        </div>
+
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

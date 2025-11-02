@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khảo sát</title>
+    <style>
+        .survey-box h2{
+            color: darkseagreen;
+            font-family: Arial, Helvetica, sans-serif;
+            font-size: 50px;
+            text-align: center;
+            font-weight: bold;
+        }
+    
+    
+        .survey-box{
+            background: #c3d7cf;
+            border-radius: 12px;
+            padding: 20px; /* thêm padding cho đẹp */
+            max-width: 600px;
+            margin: 50px ; /* căn giữa */
+        }
+    
+        /* CSS để radio & checkbox hiển thị ngang */
+        .options {
+            display: flex;
+            gap: 15px;
+            margin: 8px 0;
+        }
+    
+        textarea {
+            width: 100%;   /* full chiều rộng */
+            height: 100px; 
+            padding: 8px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            resize: vertical;
+        }
+    
+        button {
+            background: #34bd8f;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 999px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+    
+        button:hover {
+            background: #2aa77d;
+        }
+    </style>
+    
+</head>
+<body>
+    <div class="survey-box">
+        <h2>Khảo sát ý kiến</h2>
+        <form>
+          <div>
+            <label >1. Bạn thấy dịch vụ của chúng tôi như thế nào?</label>
+            <div class="options">
+              <label><input type="radio" name="rating" value="1"> Rất tệ</label>
+              <label><input type="radio" name="rating" value="2"> Tệ</label>
+              <label><input type="radio" name="rating" value="3"> Trung bình</label>
+              <label><input type="radio" name="rating" value="4"> Tốt</label>
+              <label><input type="radio" name="rating" value="5"> Xuất sắc</label>
+            </div>
+          </div>
+    
+          <div>
+            <label >2. Bạn quan tâm đến dịch vụ nào khác?</label>
+            <div class="options">
+              <label><input type="checkbox" name="service" value="A"> Dịch vụ A</label>
+              <label><input type="checkbox" name="service" value="B"> Dịch vụ B</label>
+              <label><input type="checkbox" name="service" value="C"> Dịch vụ C</label>
+            </div>
+          </div>
+    
+          <div>
+            <label >3. Góp ý thêm:</label>
+            <textarea placeholder="Hãy viết góp ý của bạn..."></textarea>
+          </div>
+    
+          <button type="submit">Gửi khảo sát</button>
+        </form>
+      </div>
+</body>
+</html>

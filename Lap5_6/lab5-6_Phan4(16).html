@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Danh sách sản phẩm</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f9fa;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr); /* 3 cột */
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #333;
+    }
+
+    .price {
+      font-size: 16px;
+      font-weight: bold;
+      color: #e74c3c;
+      margin-bottom: 10px;
+    }
+
+    .btn-buy {
+      padding: 10px;
+      background: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    .btn-buy:hover {
+      background: #219150;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h2>Sản phẩm nổi bật</h2>
+  <div class="product-grid">
+    <div class="card">
+      <img src="./minhchung/maylanh.jpg" alt="Sản phẩm 1">
+      <div class="card-content">
+        <h3>Máy lạnh Midea</h3>
+        <div class="price">4.300.000đ</div>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="./minhchung/maylanh2.jpg" alt="Sản phẩm 2">
+      <div class="card-content">
+        <h3>Máy lạnh Daikin</h3>
+        <div class="price">10.450.000đ</div>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="./minhchung/maylanh3.jpg" alt="Sản phẩm 3">
+      <div class="card-content">
+        <h3>Máy lạnh Panasonic</h3>
+        <div class="price">250.000đ</div>
+        <button class="btn-buy">Mua ngay</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

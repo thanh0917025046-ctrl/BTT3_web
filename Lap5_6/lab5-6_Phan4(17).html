@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thông tin Du lịch</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+
+    .container {
+      display: flex;
+      gap: 20px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .content {
+      flex: 1;
+    }
+
+    .content h2 {
+      color: #27ae60;
+      margin-bottom: 10px;
+    }
+
+    .content p {
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+
+    .image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .image img {
+      max-width: 100%;
+      border-radius: 12px;
+      object-fit: cover;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1> Khám phá Đà Nẵng</h1>
+  <div class="container">
+    <div class="content">
+      <h2>Bãi biển Mỹ Khê</h2>
+      <p>Bãi biển Mỹ Khê được mệnh danh là một trong những bãi biển đẹp nhất hành tinh, nổi tiếng với bờ cát trắng mịn, sóng biển hiền hòa và làn nước trong xanh.</p>
+      <p>Ngoài ra, du khách có thể trải nghiệm nhiều hoạt động thú vị như: lướt sóng, chèo SUP, thưởng thức hải sản tươi ngon hay ngắm bình minh tuyệt đẹp.</p>
+    </div>
+    <div class="image">
+      <img src="./minhchung/bai-bien-my-khe.jpg" alt="Bãi biển Mỹ Khê">
+    </div>
+  </div>
+</body>
+</html>

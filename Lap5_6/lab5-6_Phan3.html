@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in</title>
+  <style>
+    /* Căn giữa toàn màn hình */
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f0fdfa;
+      font-family: Arial, sans-serif;
+    }
+
+    .box {
+      background: rgb(224, 247, 239);
+      border: 2px solid rgb(52, 189, 143);
+      border-radius: 12px;
+      width: 400px;
+      padding: 30px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+
+    .box h2 {
+      color: rgb(52, 189, 143);
+      font-size: 36px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 14px;
+      transition: border 0.2s, box-shadow 0.2s;
+    }
+
+    /* Hiệu ứng hover + focus */
+    input:hover {
+      border-color: #34bd8f;
+    }
+
+    input:focus {
+      border-color: #34bd8f;
+      box-shadow: 0 0 4px rgba(52,189,143,0.5);
+      outline: none;
+    }
+
+    .bnt-login {
+      display: flex;
+      justify-content: center; /* nút căn giữa */
+    }
+
+    button {
+      background: #34bd8f;
+      color: white;
+      border: none;
+      padding: 10px 24px;
+      border-radius: 999px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    button:hover {
+      background: #2aa77d;
+    }
+
+    button:active {
+      transform: scale(0.97);
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Log In</h2>
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <div class="bnt-login">
+        <button type="submit">Đăng nhập</button>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

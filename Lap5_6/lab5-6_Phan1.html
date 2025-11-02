@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trang giới thiệu bản thân</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Times New Roman', Times, serif;
+      line-height: 1.6;
+      background: #f8f9fa;
+      scroll-behavior: smooth; /* cuộn mượt */
+    }
+
+    /* ---------------- MENU ---------------- */
+    .nav {
+      background-color: #0b6f6f;
+      padding: 12px 0;
+      position: sticky; /* menu dính trên cùng */
+      top: 0;
+      z-index: 1000;
+    }
+
+    .menu {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      list-style: none;
+    }
+
+    .menu li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 6px 12px;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+    }
+
+    .menu li a:hover {
+      background: #fff;
+      color: #0b6f6f;
+      transform: translateY(-3px);
+    }
+
+    /* ---------------- PROFILE ---------------- */
+    .card {
+      margin: 20px auto;
+      background-color: #ffa8e2;
+      padding: 20px 50px;
+      border-radius: 30px;
+      width: 80%;
+      max-width: 900px;
+      box-shadow: 0 8px 20px rgba(0,0,0,.15);
+      margin-top: 40px;
+    }
+
+    .profile {
+      display: flex;
+      flex-direction: row;
+      gap: 2rem;
+      align-items: center;
+    }
+
+    .profile img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+    }
+
+    .info h2 {
+      font-size: 2rem;
+      color: #008080;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      color: #228e9d;
+      display: inline-block;
+      border-radius: 16px;
+      background: #f8d5ec;
+      padding: .3rem .7rem;
+      margin-bottom: 10px;
+    }
+
+    .meta {
+      margin-bottom: 1rem;
+    }
+
+    .chip {
+      display: inline-block;
+      background: #f8d5ec;
+      color: #0b6f6f;
+      padding: .3rem .7rem;
+      font-size: 0.9rem;
+      border-radius: 16px;
+      margin-right: .5rem;
+    }
+
+    .about {
+      font-size: 1.1rem;
+      display: inline-block;
+      background: #f8d5ec;
+      border-radius: 12px;
+      padding: .3rem .7rem;
+      margin-bottom: 10px;
+    }
+
+    .action {
+      display: flex;
+      gap: 1rem;
+      margin-top: 10px;
+    }
+
+    .action a {
+      text-decoration: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: all 0.3s ease;
+    }
+
+    .bnt-primary {
+      background: #0b6f6f;
+      color: #fff;
+    }
+
+    .bnt-primary:hover {
+      background: #fff;
+      color: #0b6f6f;
+      border: 1px solid #0b6f6f;
+    }
+
+    .bnt-ghost {
+      background: #fff;
+      color: #0b6f6f;
+      border: 1px solid #0b6f6f;
+    }
+
+    .bnt-ghost:hover {
+      background: #0b6f6f;
+      color: #fff;
+    }
+
+    /* ---------------- SUBJECT LIST ---------------- */
+    .sectiontitle {
+      width: 80%;
+      max-width: 900px;
+      margin: 30px auto 10px;
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #008080;
+    }
+
+    .subject-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 20px;
+      width: 80%;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .subject-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .subject-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 16px rgba(0,0,0,.15);
+    }
+
+    .subject-card h3 {
+      color: #008080;
+      margin-bottom: 6px;
+    }
+
+    .subject-card .meta {
+      font-size: 0.9rem;
+      color: #555;
+      margin-bottom: 8px;
+    }
+
+    .subject-card .tag {
+      display: inline-block;
+      background: #e6fffb;
+      padding: 3px 8px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      color: #0b6f6f;
+    }
+
+    /* ---------------- TIMETABLE ---------------- */
+    .timetable-body {
+      width: 90%;
+      max-width: 1000px;
+      margin: 40px auto;
+    }
+
+    .time-row {
+      display: grid;
+      grid-template-columns: 120px repeat(5, 1fr);
+      gap: 10px;
+      margin-bottom: 10px;
+      align-items: center;
+    }
+
+    .time-label {
+      font-weight: bold;
+      color: #0b6f6f;
+    }
+
+    .slot {
+      background: #fff;
+      border-radius: 8px;
+      padding: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,.1);
+      transition: all 0.3s;
+    }
+
+    .slot:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(0,0,0,.15);
+    }
+
+    .slot.empty {
+      background: transparent;
+      border: 1px dashed rgba(0,0,0,.2);
+    }
+
+    .slot .subject { font-weight: bold; color:#0b6f6f; }
+    .slot .meta { font-size:.85rem; color:#555; }
+    .slot .room { font-size:.8rem; color:#906; }
+
+    .slot.core { background: linear-gradient(180deg,#f0fffe,#e6fffb); }
+    .slot.lab { background: linear-gradient(180deg,#fff7f8,#fff0f3); }
+    .slot.elective { background: linear-gradient(180deg,#fffdf5,#fff7e6); }
+
+    @media(max-width:768px){
+      .time-row { grid-template-columns: 100px 1fr; }
+    }
+
+    /* ---------------- FORM ---------------- */
+    .form {
+      width: 80%;
+      max-width: 600px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,.1);
+    }
+
+    .form h1 {
+      margin-bottom: 20px;
+      color: #008080;
+    }
+
+    .forminfo input {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 12px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+      transition: border 0.3s;
+    }
+
+    .forminfo input:focus {
+      border: 1px solid #008080;
+    }
+
+    .form button {
+      background: #0b6f6f;
+      color: #fff;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+
+    .form button:hover {
+      background: #fff;
+      color: #0b6f6f;
+      border: 1px solid #0b6f6f;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="nav">
+    <ul class="menu">
+      <li><a href="#sectionprofile">Trang chủ</a></li>
+      <li><a href="#sectionsubject">Danh sách môn học</a></li>
+      <li><a href="#sectiontimetable">Thời khóa biểu</a></li>
+      <li><a href="#sectionform">Form đăng kí</a></li>
+    </ul>
+  </nav>
+
+  <!-- PROFILE -->
+  <section id="sectionprofile">
+    <main class="card">
+      <section class="profile">
+        <figure>
+          <img src="avatar.jpg" alt="avatar">
+        </figure>
+        <div class="info">
+          <h2>Nguyễn Hồ Thảo Nguyên</h2>
+          <p class="subtitle">Data Analyst</p>
+          <div class="meta">
+            <span class="chip">Hồ Chí Minh</span>
+            <span class="chip">1 năm kinh nghiệm</span>
+            <span class="chip">SQL Server</span>
+          </div>
+          <p class="about">Là một Data Analyst</p>
+          <div class="action">
+            <a class="bnt-primary" href="mailto:nguyenhothaonguyen8@gmail.com">Liên hệ</a>
+            <a class="bnt-ghost" href="#sectionsubject">Xem dự án</a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </section>
+
+  <!-- SUBJECT LIST -->
+  <section id="sectionsubject">
+    <h2 class="sectiontitle">Danh sách môn học</h2>
+    <div class="subject-grid">
+      <div class="subject-card">
+        <h3>Phân tích định lượng</h3>
+        <p class="meta">QL101 • 3 tín chỉ</p>
+        <p>Giới thiệu phương pháp thống kê, hồi quy và phân tích dữ liệu.</p>
+        <span class="tag">Cơ bản</span>
+      </div>
+      <div class="subject-card">
+        <h3>Cơ sở dữ liệu</h3>
+        <p class="meta">DB201 • 3 tín chỉ</p>
+        <p>Thiết kế mô hình quan hệ, SQL (SELECT, JOIN), quản trị SQL Server.</p>
+        <span class="tag">Thực hành</span>
+      </div>
+      <div class="subject-card">
+        <h3>Visualization</h3>
+        <p class="meta">VIS150 • 2 tín chỉ</p>
+        <p>Trực quan hóa dữ liệu với biểu đồ, dashboard (Power BI, Tableau).</p>
+        <span class="tag">Cơ bản</span>
+      </div>
+      <div class="subject-card">
+        <h3>Machine Learning</h3>
+        <p class="meta">ML310 • 3 tín chỉ</p>
+        <p>Thuật toán học máy cơ bản: hồi quy, phân lớp, clustering.</p>
+        <span class="tag">Nâng cao</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMETABLE -->
+  <section id="sectiontimetable">
+    <h2 class="sectiontitle">Thời khóa biểu</h2>
+    <div class="timetable-body">
+      <div class="time-row">
+        <div class="time-label">7:00 - 8:30</div>
+        <div class="slot core"><div class="subject">Phân tích định lượng</div><div class="meta">QL101</div><div class="room">A101</div></div>
+        <div class="slot empty"></div>
+        <div class="slot lab"><div class="subject">Thực hành SQL</div><div class="meta">SQL350</div><div class="room">Lab DB</div></div>
+        <div class="slot elective"><div class="subject">Visualization</div><div class="meta">VIS150</div><div class="room">B203</div></div>
+        <div class="slot"><div class="subject">Quản lý dự án</div><div class="meta">PM101</div><div class="room">C105</div></div>
+      </div>
+
+      <div class="time-row">
+        <div class="time-label">8:40 - 10:10</div>
+        <div class="slot"><div class="subject">Cơ sở dữ liệu</div><div class="meta">DB201</div><div class="room">A101</div></div>
+        <div class="slot core"><div class="subject">Machine Learning</div><div class="meta">ML310</div><div class="room">B204</div></div>
+        <div class="slot empty"></div>
+        <div class="slot"><div class="subject">Seminar</div><div class="meta">Chuyên đề</div><div class="room">Hội trường</div></div>
+        <div class="slot empty"></div>
+      </div>
+
+      <div class="time-row">
+        <div class="time-label">10:30 - 12:00</div>
+        <div class="slot empty"></div>
+        <div class="slot"><div class="subject">Lập trình Python</div><div class="meta">CS120</div><div class="room">Lab A</div></div>
+        <div class="slot"><div class="subject">Thực hành R</div><div class="meta">STAT200</div><div class="room">Lab Stats</div></div>
+        <div class="slot empty"></div>
+        <div class="slot"><div class="subject">Đọc tài liệu</div><div class="meta">Tự học</div><div class="room">Phòng tự học</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM -->
+  <section id="sectionform">
+    <h2 class="sectiontitle">Form đăng kí thông tin</h2>
+    <div class="form">
+      <h1>Form đăng kí</h1>
+      <div class="forminfo">
+        <input type="text" placeholder="Họ và tên">
+        <input type="email" placeholder="Email">
+        <input type="tel" placeholder="Số điện thoại">
+        <button type="submit">Gửi</button>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

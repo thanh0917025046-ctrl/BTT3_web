@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Cá Nhân</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background: #f4f4f9;
+    }
+
+    .cv-container {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    /* Cột trái */
+    .left {
+      background: #2c3e50;
+      color: white;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .left h2 {
+      margin-top: 0;
+      border-bottom: 2px solid #ecf0f1;
+      padding-bottom: 5px;
+    }
+
+    /* Cột phải */
+    .right h2 {
+      border-bottom: 2px solid #2c3e50;
+      padding-bottom: 5px;
+      margin-top: 0;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .item i {
+      background: #2c3e50;
+      color: white;
+      padding: 8px;
+      border-radius: 50%;
+      font-size: 14px;
+    }
+
+    /* Responsive */
+    @media(max-width: 768px) {
+      .cv-container {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cv-container">
+    <!-- Cột trái -->
+    <div class="left">
+      <h2>Thông tin cá nhân</h2>
+      <p><strong>Họ tên:</strong> Nguyễn Hồ Thảo Nguyên </p>
+      <p><strong>Email:</strong> nguyenhothaonguyen@example.com</p>
+      <p><strong>Điện thoại:</strong> 0123 456 789</p>
+
+      <h2>Kỹ năng</h2>
+      <ul>
+        <li>HTML, CSS, JS</li>
+        <li>Python, Java</li>
+        <li>Kỹ năng giao tiếp</li>
+      </ul>
+    </div>
+
+    <!-- Cột phải -->
+    <div class="right">
+      <div class="section">
+        <h2>Kinh nghiệm</h2>
+        <div class="item">
+          <i>💼</i>
+          <div>
+            <h3>Công ty AF </h3>
+            <p>Front-end Developer (2021 - nay)</p>
+            <p>Phát triển giao diện web responsive, tối ưu hiệu năng.</p>
+          </div>
+        </div>
+        <div class="item">
+          <i>💼</i>
+          <div>
+            <h3>Công ty HP </h3>
+            <p>Intern Web Developer (2020 - 2021)</p>
+            <p>Thực tập xây dựng landing page, hỗ trợ thiết kế UI.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>Học vấn</h2>
+        <div class="item">
+          <i>🎓</i>
+          <div>
+            <h3>Đại học Công Nghiệp TPHCM </h3>
+            <p> Công nghệ thông tin (2023 - 2027)</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Thanh Toán Đơn Hàng</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f2f6fc;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+    .checkout-form {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      max-width: 900px;
+      width: 100%;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      display: grid;
+      grid-template-columns: 1fr 1fr; /* 2 cột */
+      gap: 20px;
+    }
+    .checkout-form h2 {
+      grid-column: span 2;
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 20px;
+    }
+    .form-group {
+      display: flex;
+      flex-direction: column;
+      margin-bottom: 12px;
+    }
+    label {
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #333;
+    }
+    input, select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+    button {
+      grid-column: span 2;
+      padding: 12px;
+      background: #27ae60;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+    button:hover {
+      background: #219150;
+      transform: scale(1.02);
+    }
+
+    /* Responsive: màn hình nhỏ thì gộp 1 cột */
+    @media (max-width: 768px) {
+      .checkout-form {
+        grid-template-columns: 1fr;
+      }
+      button {
+        grid-column: span 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <form class="checkout-form">
+    <h2>Thanh Toán Đơn Hàng</h2>
+
+    <!-- Cột trái: Thông tin người nhận -->
+    <div>
+      <h3>Thông tin người nhận</h3>
+      <div class="form-group">
+        <label>Họ và tên</label>
+        <input type="text" required>
+      </div>
+      <div class="form-group">
+        <label>Số điện thoại</label>
+        <input type="tel" required>
+      </div>
+      <div class="form-group">
+        <label>Địa chỉ</label>
+        <input type="text" required>
+      </div>
+      <div class="form-group">
+        <label>Tỉnh/Thành phố</label>
+        <input type="text" required>
+      </div>
+    </div>
+
+    <!-- Cột phải: Thông tin thanh toán -->
+    <div>
+      <h3>Thông tin thanh toán</h3>
+      <div class="form-group">
+        <label>Phương thức thanh toán</label>
+        <select>
+          <option>Thanh toán khi nhận hàng (COD)</option>
+          <option>Chuyển khoản ngân hàng</option>
+          <option>Ví điện tử</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Số thẻ</label>
+        <input type="text" placeholder="XXXX-XXXX-XXXX-XXXX">
+      </div>
+      <div class="form-group">
+        <label>Ngày hết hạn</label>
+        <input type="month">
+      </div>
+      <div class="form-group">
+        <label>CVV</label>
+        <input type="password" maxlength="3">
+      </div>
+    </div>
+
+    <!-- Nút gửi -->
+    <button type="submit">Xác nhận thanh toán</button>
+  </form>
+</body>
+</html>

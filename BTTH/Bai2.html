@@ -24,7 +24,7 @@
 
     .header {
       grid-area: header;
-      background-color: aqua;
+     
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -45,32 +45,41 @@
 
     .left {
       grid-area: left;
-      background-color: beige;
+     
       padding: 20px;
     }
 
     .right {
       grid-area: right;
-      background-color: aquamarine;
+      
       padding: 20px;
       text-align: center;
     }
 
     .right img {
-      max-width: 100%;
+      max-width: 500px;
       height: auto;
     }
 
     .footer {
       grid-area: footer;
-      background-color: blueviolet;
+      
       color: white;
       text-align: center;
       padding: 10px;
     }
+    .right_chu{
+      color: blue;
+    }
+    .h_chu{
+      font-family: Arial
+    }
+
+    
   </style>
 </head>
 <body>
+  
   <div class="container">
     <div class="header">
       <ul>
@@ -80,22 +89,70 @@
         <li>About</li>
         <li>Contact</li>
       </ul>
-      <div>Sky World</div>
+      <div class="h_chu">Sky World</div>
     </div>
 
     <div class="left">
       <h1>Registration Information</h1>
       <p>Start your journey by filling out the form below.</p>
       <p>More details coming soon...</p>
+      <form >
+        <div>
+          <label for="title">
+            Title:    
+          </label>
+          <select>
+            <option>Mr</option>
+            <option>Mrs</option>
+          </select>
+        </div>
+        <div>
+          <label for="fname">
+            Full Name*
+          </label>
+          <input type="text" id="fname" name="fname">
+        </div>
+          <label for ="Madres">
+            Maailing Address
+
+          </label>
+          <input type="text" id="Madres" name="Madres">
+        <div>
+          <label>
+            City
+
+          </label>
+          <input type="text">
+
+        </div>
+        <div>
+          <label>
+            Country
+          </label>
+          <input type="text">
+        </div>
+        <div class="th">
+          
+          <label>
+            Specific questions or requests about your tour
+          </label> 
+            <input type="text">
+        </div>
+      
+        <input type="submit">
+        <input type="reset">
+
+
+      </form>
     </div>
 
     <div class="right">
-      <img src="/minhchung/sky.png" alt="Sky World">
-      <p>You've arrived. Journeys as great as the destinations.</p>
+      <img src="/minhchung/sky.png" alt="Sky Wrld">
+      <div class="right_chu"><p>You've arrived.<br> Journeys as great as the destinations.</p></div>
     </div>
 
     <div class="footer">
-      ©2006 Sky World Tours. All rights reserved. | Student Name | Student ID | Testing date: Sept 2006
+      ©2006 Sky World Tours. All rights reserved.<br> | Student Name | Student ID | Testing date: Sept 2006
     </div>
   </div>
 </body>
